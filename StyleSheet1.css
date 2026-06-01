@@ -1,0 +1,184 @@
+﻿* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Segoe UI", sans-serif;
+}
+
+body {
+	background: #0f172a;
+	color: white;
+}
+
+/* NAVBAR */
+header {
+	position: fixed;
+	width: 100%;
+	background: rgba(15, 23, 42, 0.9);
+	padding: 15px 0;
+	z-index: 1000;
+}
+
+nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 85%;
+	margin: auto;
+}
+
+.logo {
+	color: #38bdf8;
+}
+
+.nav-links {
+	display: flex;
+	list-style: none;
+}
+
+	.nav-links li {
+		margin-left: 20px;
+	}
+
+	.nav-links a {
+		text-decoration: none;
+		color: white;
+		transition: 0.3s;
+	}
+
+		.nav-links a:hover {
+			color: #38bdf8;
+		}
+
+.menu {
+	display: none;
+	font-size: 28px;
+	cursor: pointer;
+}
+
+/* HERO */
+.hero {
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+.hero-content {
+	max-width: 600px;
+}
+
+.profile-pic {
+	width: 140px;
+	height: 140px;
+	border-radius: 40%;
+	object-fit: cover;
+	border: 4px solid #38bdf8;
+	margin-bottom: 20px;
+}
+
+.hero h1 {
+	font-size: 40px;
+}
+
+.hero span {
+	color: #38bdf8;
+}
+
+.hero p {
+	margin: 10px 0 20px;
+	color: #cbd5e1;
+}
+
+.btn {
+	background: #38bdf8;
+	padding: 12px 25px;
+	border-radius: 25px;
+	text-decoration: none;
+	color: black;
+	font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+	padding: 80px 10%;
+	text-align: center;
+}
+
+h2 {
+	margin-bottom: 20px;
+	color: #38bdf8;
+}
+
+/* PROJECTS */
+.project-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 20px;
+}
+
+.card {
+	background: #1e293b;
+	padding: 20px;
+	border-radius: 12px;
+	transition: 0.3s;
+}
+
+	.card:hover {
+		transform: translateY(-5px);
+		background: #334155;
+	}
+
+/* CONTACT */
+form {
+	max-width: 500px;
+	margin: auto;
+	display: flex;
+	flex-direction: column;
+}
+
+input, textarea {
+	margin: 10px 0;
+	padding: 12px;
+	border: none;
+	border-radius: 8px;
+}
+
+button {
+	background: #38bdf8;
+	padding: 12px;
+	border: none;
+	border-radius: 8px;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+	padding: 20px;
+	text-align: center;
+	background: #020617;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+	.nav-links {
+		display: none;
+		position: absolute;
+		top: 60px;
+		right: 0;
+		background: #1e293b;
+		width: 100%;
+		flex-direction: column;
+		text-align: center;
+	}
+
+		.nav-links.active {
+			display: flex;
+		}
+
+	.menu {
+		display: block;
+	}
+}
